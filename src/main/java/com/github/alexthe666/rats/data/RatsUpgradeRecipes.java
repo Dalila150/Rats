@@ -475,23 +475,23 @@ public class RatsUpgradeRecipes extends RecipeProvider {
 				.define('E', Tags.Items.STORAGE_BLOCKS_EMERALD).unlockedBy("has_emerald", has(Tags.Items.STORAGE_BLOCKS_EMERALD))
 				.save(consumer, new ResourceLocation(RatsMod.MODID, "upgrades/aristocrat_upgrade"));
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.MISC, RatsItemRegistry.RAT_UPGRADE_TNT.get())
-				.pattern("GTG")
-				.pattern("TUT")
-				.pattern("GTG")
-				.define('G', Tags.Items.GUNPOWDER).unlockedBy("has_gunpowder", has(Tags.Items.GUNPOWDER))
-				.define('T', Items.TNT).unlockedBy("has_tnt", has(Items.TNT))
-				.define('U', RatsItemRegistry.RAT_UPGRADE_BASIC.get()).unlockedBy("has_upgrade", has(RatsItemRegistry.RAT_UPGRADE_BASIC.get()))
-				.save(consumer, new ResourceLocation(RatsMod.MODID, "upgrades/tnt_upgrade"));
+		// ShapedRecipeBuilder.shaped(RecipeCategory.MISC, RatsItemRegistry.RAT_UPGRADE_TNT.get())
+		// 		.pattern("GTG")
+		// 		.pattern("TUT")
+		// 		.pattern("GTG")
+		// 		.define('G', Tags.Items.GUNPOWDER).unlockedBy("has_gunpowder", has(Tags.Items.GUNPOWDER))
+		// 		.define('T', Items.TNT).unlockedBy("has_tnt", has(Items.TNT))
+		// 		.define('U', RatsItemRegistry.RAT_UPGRADE_BASIC.get()).unlockedBy("has_upgrade", has(RatsItemRegistry.RAT_UPGRADE_BASIC.get()))
+		// 		.save(consumer, new ResourceLocation(RatsMod.MODID, "upgrades/tnt_upgrade"));
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.MISC, RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get())
-				.pattern("CTC")
-				.pattern("TUT")
-				.pattern("CTC")
-				.define('C', RatsItemRegistry.CHARGED_CREEPER_CHUNK.get()).unlockedBy("has_chunk", has(RatsItemRegistry.CHARGED_CREEPER_CHUNK.get()))
-				.define('T', RatsItemRegistry.RAT_UPGRADE_TNT.get()).unlockedBy("has_tnt", has(RatsItemRegistry.RAT_UPGRADE_TNT.get()))
-				.define('U', RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get()).unlockedBy("has_upgrade", has(RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get()))
-				.save(consumer, new ResourceLocation(RatsMod.MODID, "upgrades/tnt_survivor_upgrade"));
+		// ShapedRecipeBuilder.shaped(RecipeCategory.MISC, RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get())
+		// 		.pattern("CTC")
+		// 		.pattern("TUT")
+		// 		.pattern("CTC")
+		// 		.define('C', RatsItemRegistry.CHARGED_CREEPER_CHUNK.get()).unlockedBy("has_chunk", has(RatsItemRegistry.CHARGED_CREEPER_CHUNK.get()))
+		// 		.define('T', RatsItemRegistry.RAT_UPGRADE_TNT.get()).unlockedBy("has_tnt", has(RatsItemRegistry.RAT_UPGRADE_TNT.get()))
+		// 		.define('U', RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get()).unlockedBy("has_upgrade", has(RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get()))
+		// 		.save(consumer, new ResourceLocation(RatsMod.MODID, "upgrades/tnt_survivor_upgrade"));
 
 		ShapedRecipeBuilder.shaped(RecipeCategory.MISC, RatsItemRegistry.RAT_UPGRADE_PLACER.get())
 				.pattern("DCD")

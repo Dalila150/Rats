@@ -185,8 +185,8 @@ public class RatsCreativeTabRegistry {
 				output.accept(RatsItemRegistry.RAT_UPGRADE_POISON.get());
 				output.accept(RatsItemRegistry.RAT_UPGRADE_UNDERWATER.get());
 				output.accept(RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get());
-				output.accept(RatsItemRegistry.RAT_UPGRADE_TNT.get());
-				output.accept(RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get());
+				// output.accept(RatsItemRegistry.RAT_UPGRADE_TNT.get());
+				// output.accept(RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get());
 				output.accept(RatsItemRegistry.RAT_UPGRADE_ARISTOCRAT.get());
 				output.accept(RatsItemRegistry.RAT_UPGRADE_VOODOO.get());
 				output.accept(RatsItemRegistry.RAT_UPGRADE_SUPPORT.get());

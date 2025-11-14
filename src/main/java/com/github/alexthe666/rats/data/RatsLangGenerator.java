@@ -273,8 +273,8 @@ public class RatsLangGenerator extends LanguageProvider {
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_SUPPORT, "Rat Upgrade: Supporter", "Rat will throw healing potions when your health is low", "Rat may occasionally throw other potion buffs if you have full health");
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TICK_ACCELERATOR, "Rat Upgrade: Tick Accele-RAT-or", "Rat will slightly increase tick speed of any block it stands over or under", "Includes crops and machines");
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TIME_MANIPULATOR, "Rat Upgrade: Time Manipu-Rat-or", "Rat will greatly increase tick speed of any block in a 5x3x5 area around it", "Includes crops and machines");
-		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TNT, "Rat Upgrade: TNT", "Rat will explode upon attacking", "May kill rat and injure any nearby entities");
-		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR, "Rat Upgrade: TNT Expert", "Rat will explode upon attacking", "Will not damage rat or allies directly", "Rat will not take damage from explosions or falling");
+		//this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TNT, "Rat Upgrade: TNT", "Rat will explode upon attacking", "May kill rat and injure any nearby entities");
+		//this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR, "Rat Upgrade: TNT Expert", "Rat will explode upon attacking", "Will not damage rat or allies directly", "Rat will not take damage from explosions or falling");
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_UNDEAD, "Rat Upgrade: Undead", "Rat gains skeletal appearance", "Rat cannot be targeted by monsters");
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_UNDERWATER, "Rat Upgrade: Extra Breath", "Rat will not take damage from:", " -Suffocation", " -Drowning");
 		this.addItemWithDesc(RatsItemRegistry.RAT_UPGRADE_VOODOO, "Rat Upgrade: Voodoo", "Rat takes damage instead of its owner, only when within a certain distance", "Damage is evenly distributed amongst multiple rats with this upgrade");

@@ -21,7 +21,7 @@ public class RatsUpgradeConflictRegistry {
 	private static final Map<Item, Item[]> REGISTERED_CONFLICTS = Maps.newHashMap();
 	public static final Item[] HARVEST_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_PICKPOCKET.get(), RatsItemRegistry.RAT_UPGRADE_GARDENER.get(), RatsItemRegistry.RAT_UPGRADE_LUMBERJACK.get(), /*RatsItemRegistry.RAT_UPGRADE_MINER.get(), RatsItemRegistry.RAT_UPGRADE_MINER_ORE.get(),*/ RatsItemRegistry.RAT_UPGRADE_QUARRY.get(), RatsItemRegistry.RAT_UPGRADE_FARMER.get(), RatsItemRegistry.RAT_UPGRADE_FISHERMAN.get(), RatsItemRegistry.RAT_UPGRADE_MILKER.get(), RatsItemRegistry.RAT_UPGRADE_SHEARS.get(), RatsItemRegistry.RAT_UPGRADE_PLACER.get(), RatsItemRegistry.RAT_UPGRADE_BREEDER.get()};
 	public static final Item[] TRANSPORT_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_BASIC_ENERGY.get(), RatsItemRegistry.RAT_UPGRADE_ADVANCED_ENERGY.get(), RatsItemRegistry.RAT_UPGRADE_ELITE_ENERGY.get(), RatsItemRegistry.RAT_UPGRADE_EXTREME_ENERGY.get(), RatsItemRegistry.RAT_UPGRADE_BUCKET.get(), RatsItemRegistry.RAT_UPGRADE_BIG_BUCKET.get()};
-	public static final Item[] EXPLOSION_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_TNT.get(), RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get(), RatlantisItemRegistry.RAT_UPGRADE_BUCCANEER.get()};
+	//public static final Item[] EXPLOSION_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_TNT.get(), RatsItemRegistry.RAT_UPGRADE_TNT_SURVIVOR.get(), RatlantisItemRegistry.RAT_UPGRADE_BUCCANEER.get()};
 	public static final Item[] PROCESSING_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_CRAFTING.get(), RatsItemRegistry.RAT_UPGRADE_CHEF.get(), RatlantisItemRegistry.RAT_UPGRADE_ARCHEOLOGIST.get(), RatsItemRegistry.RAT_UPGRADE_CHRISTMAS.get(), RatsItemRegistry.RAT_UPGRADE_ENCHANTER.get(), RatsItemRegistry.RAT_UPGRADE_DISENCHANTER.get()};
 	public static final Item[] MOUNT_CONFLICTS = new Item[]{RatsItemRegistry.RAT_UPGRADE_CHICKEN_MOUNT.get(), RatsItemRegistry.RAT_UPGRADE_GOLEM_MOUNT.get(), RatsItemRegistry.RAT_UPGRADE_STRIDER_MOUNT.get(), RatlantisItemRegistry.RAT_UPGRADE_AUTOMATON_MOUNT.get(), RatsItemRegistry.RAT_UPGRADE_BEAST_MOUNT.get(), RatlantisItemRegistry.RAT_UPGRADE_BIPLANE_MOUNT.get()};
 
@@ -37,7 +37,7 @@ public class RatsUpgradeConflictRegistry {
 		REGISTERED_CONFLICTS.put(RatsItemRegistry.RAT_UPGRADE_DAMAGE_PROTECTION.get(), new Item[]{RatsItemRegistry.RAT_UPGRADE_ASBESTOS.get(), RatsItemRegistry.RAT_UPGRADE_POISON.get(), RatsItemRegistry.RAT_UPGRADE_UNDERWATER.get()});
 		Arrays.stream(HARVEST_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, HARVEST_CONFLICTS));
 		Arrays.stream(TRANSPORT_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, TRANSPORT_CONFLICTS));
-		Arrays.stream(EXPLOSION_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, EXPLOSION_CONFLICTS));
+		//Arrays.stream(EXPLOSION_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, EXPLOSION_CONFLICTS));
 		Arrays.stream(PROCESSING_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, PROCESSING_CONFLICTS));
 		Arrays.stream(MOUNT_CONFLICTS).toList().forEach(item -> REGISTERED_CONFLICTS.put(item, MOUNT_CONFLICTS));
 	}
