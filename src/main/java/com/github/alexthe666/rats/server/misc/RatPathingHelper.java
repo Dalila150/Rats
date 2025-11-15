@@ -9,6 +9,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.ChestBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.phys.BlockHitResult;
@@ -24,8 +26,22 @@ import java.util.function.Function;
 public class RatPathingHelper {
 
 	public static boolean canSeeOrDigToBlock(DiggingRat rat, BlockPos destination) {
-		BlockHitResult result = clipWithConditions(rat.level(), new ClipContext(rat.position(), Vec3.atCenterOf(destination), ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, rat), !rat.isOnDiggingCooldown());
-		return result.getType() == HitResult.Type.MISS;
+    	Level level = rat.level();
+
+    	BlockHitResult result = clipWithConditions(
+        level,
+        new ClipContext(rat.position(), Vec3.atCenterOf(destination),
+        ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, rat),
+        !rat.isOnDiggingCooldown()
+    	);
+
+		if (result.getType() == HitResult.Type.MISS) {
+    	return true;
+		}
+
+		BlockPos hitPos = result.getBlockPos();
+		BlockState hitState = level.getBlockState(hitPos);
+		return hitState.getBlock() instanceof ChestBlock;
 	}
 
 	public static boolean canSeeBlock(AbstractRat rat, BlockPos destination) {
